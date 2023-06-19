@@ -1,0 +1,7 @@
+* Met PHP kun je - meestal in combinatie met een database - dynamische content verzorgen.
+* Op grotere websites worden de verschillende pagina's namelijk niet één voor één aangemaakt.
+* Deze worden automatisch gegenereerd op basis van de beschikbare gegevens en instellingen.
+* Denk bijvoorbeeld aan een webshop met duizenden productpagina's.
+* Een statische website gemaakt met HTML & CSS is per definitie éénrichtingsverkeer: van de webserver naar de gebruiker.
+* Door PHP te gebruiken kun je gebruikers ook informatie laten uitwisselen met de server.
+* Denk bijvoorbeeld aan de mogelijkheid om jezelf te registreren of in te loggen, een bestelling te plaatsen, een zoekfunctie of een contactformulier.
